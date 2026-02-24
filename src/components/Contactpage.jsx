@@ -1,7 +1,12 @@
 import React from "react";
 
+
 function Contactpage(){
-    return<h1>Contact Page</h1>
-}
+   
+    return(
+    <div>
+    <h1>Contact Page</h1>
+     </div>
+)};
 
 export default Contactpage;

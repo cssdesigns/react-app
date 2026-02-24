@@ -14,6 +14,7 @@ function Login(){
     <input type="password" className="userenter" placeholder="Enter Password"/><br/>
     {!isRegistered  && <div><label>Confirm Password</label> <input type="password" className="userenter" placeholder="Confirm Password"/></div>}
     <button type="submit" >{!isRegistered ? "Register" :"Login"  } </button>
+    
 
     </div>
 

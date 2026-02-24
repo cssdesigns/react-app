@@ -5,12 +5,14 @@ import Home from "./Home";
 import About from "./About";
 import Contactpage from "./Contactpage";
 import Login from "./login";
+import Counterpage from "./Counterpage";
+import ReactForm from "./ReactForms";
+import ReactFormTwo from "./ReactFormsTwo";
 
-var isLoggedIn = false;
+var isLoggedIn = true;
 
 function Master(){
 return ( 
-        isLoggedIn === false ? 
 
     <div className="maindiv">
         <Routes>
@@ -18,19 +20,14 @@ return (
         <Route path="/Home" element={<Home />} />
         <Route path="/about" element={<About />} />
         <Route path="/contactpage" element={<Contactpage />} />
-        <Route path="/Login" element={<Login />} />
+        { isLoggedIn ? <Route path="/Login" element={<Login />} /> : null}
+        <Route path="/CounterPage" element={<Counterpage />} />
+        <Route path="/ReactForms" element={<ReactForm />} />
+         <Route path="/ReactFormsTwo" element={<ReactFormTwo />} />
         </Routes>
     </div> 
-    :
-        <div className="maindiv">
-        <Routes>
-        <Route path="/Login" element={<Login />} />
-        <Route path="/" element={<Home />} />
-        <Route path="/about" element={<About />} />
-        <Route path="/contactpage" element={<Contactpage />} />
-        <Route path="/Login" element={<Login />} />
-        </Routes>
-    </div> 
+    
+
 );
 
 }

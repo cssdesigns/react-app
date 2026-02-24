@@ -1,3 +1,6 @@
+@import "tailwindcss";
+
+npm run dev
 :root {
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
@@ -257,15 +260,49 @@ input.userenter {
     border-radius: 8px;
     width: 100%;
 }
-button {
-    background: #008080;
-    color: #fff;
-    margin-bottom: 10px;
-    padding: 10px 10px 14px 10px;
-    line-height: 14px;
-}
+
 label {
     font-size: 12px;
     margin-bottom: 4px;
     font-weight: 500;
+}
+
+.Time, .counterpage {
+  margin: 0 auto;
+  width: 500px;
+  text-align: center;
+}
+
+
+.Count-Section {
+  padding: 10px;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  width: 50%;
+  margin: 40px auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ccc;
+}
+.counterpage h3 {
+  line-height: 100px;
+  font-size: 64px;
+}
+button,
+input,
+select,
+optgroup,
+textarea,
+::file-selector-button {
+  font: inherit;
+  font-feature-settings: inherit;
+  font-variation-settings: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  border-radius: 0;
+  background-color: transparent;
+  opacity: 1;
+  min-height: 40px;
+  border-radius: 4px !important;
+      border: 1px solid #ccc;
+      width: 100%;
 }

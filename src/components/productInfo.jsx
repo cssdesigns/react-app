@@ -123,7 +123,7 @@ email: "d@dojacat.com"
 
 {
 id: "16",
-name: "Doja sat",
+name: "Satish",
 imgURL: "https://m.media-amazon.com/images/S/pv-target-images/16627900db04b76fae3b64266ca161511422059cd24062fb5d900971003a0b70._SX1080_FMjpg_.jpg",
 phone: "+123 456 803",
 email: "d@dojacat.com"

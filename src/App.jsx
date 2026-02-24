@@ -4,6 +4,8 @@ import Header from './components/header';
 import Master from './components/master';
 import Footer from './components/Footer';
 import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
+import './index.css';
+
 
 
 function App() {

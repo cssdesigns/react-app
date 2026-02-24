@@ -11,6 +11,9 @@ function NavSec(){
         <Link to="/about">About</Link>
         <Link to="/contactpage">Contact</Link>
         {!isLoggedIn ? <Link to="/Login">Login</Link>: null }
+        <Link to="/Counterpage">Counter Page</Link>
+        <Link to="/ReactForms">Form</Link>
+        <Link to="/ReactFormsTwo">Form</Link>
       </nav> 
   );
 
