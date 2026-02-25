@@ -72,6 +72,7 @@ button:focus-visible {
   position: relative;
   height: 100vh;
   width: 100%;
+  max-width:100vw;
    box-sizing: border-box;
 }
 
